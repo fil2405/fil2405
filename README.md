@@ -1,6 +1,6 @@
 # Hi, I'm Filippo👋
 
-M.Sc. Student in **Artificial Intelligence & Big Data Analytics** at the University of Rome Tor Vergata.
+M.Sc. Student in **Computer Science** at the University of Rome Sapienza.
 
 ### Tech Stack
 - **Languages:** Python, C++, C, SQL, Java
